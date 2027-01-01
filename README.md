@@ -6,13 +6,13 @@ I study **Computer Engineering at Düzce University**. I build embedded systems 
 
 ## Featured build
 
-### [ESP32-S3 Pulse Monitor ↗](https://github.com/nrnebioglu61-gif/esp32-pulse-monitor)
+### [ESP32-S3 Pulse Monitor ↗](https://github.com/nurnebioglu/esp32-pulse-monitor)
 
 An optical sensor, a motion sensor and a small OLED share one I²C bus. The ESP32-S3 runs a local web dashboard and can publish readings to Adafruit IO.
 
 One question came up during testing — why did pulse estimates sometimes jump even when the finger stayed still? That’s what drew me to signal quality and the challenge of deciding when a reading is reliable enough to display.
 
-[Explore the firmware](https://github.com/nrnebioglu61-gif/esp32-pulse-monitor/blob/main/Saglik_V7_2.ino) · [Setup guide / Türkçe kurulum](https://github.com/nrnebioglu61-gif/esp32-pulse-monitor#readme)
+[Explore the firmware](https://github.com/nurnebioglu/esp32-pulse-monitor/blob/main/Saglik_V7_2.ino) · [Setup guide / Türkçe kurulum](https://github.com/nurnebioglu/esp32-pulse-monitor#readme)
 
 ## Beyond the board
 
